@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /includes/
+
+Sitemap: https://www.rightwayngo.org/sitemap.php
+Sitemap: https://www.rightwayngo.org/sitemap.xml

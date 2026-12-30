@@ -1,0 +1,5 @@
+Options -Indexes
+# Block direct access to ID cards; photos served only via script
+<FilesMatch "\.(json|php|phtml)$">
+    Require all denied
+</FilesMatch>
